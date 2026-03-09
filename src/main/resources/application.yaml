@@ -5,5 +5,8 @@ spring:
     uri: mongodb://localhost:27017/social_chat
     representation:
       uuid: standard
+mongock:
+  migration-scan-package:
+    - com.islamhamada.chat.migration
 server:
   port: 8081
