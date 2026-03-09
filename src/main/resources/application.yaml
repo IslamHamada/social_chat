@@ -1,5 +1,9 @@
 spring:
   application:
     name: chat
+  mongodb:
+    uri: mongodb://localhost:27017/social_chat
+    representation:
+      uuid: standard
 server:
   port: 8081
